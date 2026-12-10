@@ -445,13 +445,13 @@ objects:
             valueFrom:
               secretKeyRef:
                 name: kessel-auth
-                key: client_id
+                key: client-id
                 optional: true
           - name: PULP_KESSEL_CLIENT_SECRET
             valueFrom:
               secretKeyRef:
                 name: kessel-auth
-                key: client_secret
+                key: password
                 optional: true
           - name: PULP_USE_X_FORWARDED_HOST
             value: ${PULP_USE_X_FORWARDED_HOST}
@@ -647,13 +647,13 @@ objects:
             valueFrom:
               secretKeyRef:
                 name: kessel-auth
-                key: client_id
+                key: client-id
                 optional: true
           - name: PULP_KESSEL_CLIENT_SECRET
             valueFrom:
               secretKeyRef:
                 name: kessel-auth
-                key: client_secret
+                key: password
                 optional: true
           - name: PULP_TOKEN_AUTH_DISABLED
             value: ${PULP_TOKEN_AUTH_DISABLED}
